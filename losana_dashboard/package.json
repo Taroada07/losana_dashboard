@@ -1,0 +1,61 @@
+{
+  "name": "losana-dashboard",
+  "version": "1.0.0",
+  "description": "Losana Dashboard - A Solana Mobile wallet visualization app",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "expo": "~50.0.0",
+    "expo-status-bar": "~1.11.1",
+    "react": "18.2.0",
+    "react-native": "0.73.6",
+    "react-native-safe-area-context": "4.8.2",
+    "react-native-screens": "~3.29.0",
+    "@react-navigation/native": "^6.1.9",
+    "@react-navigation/stack": "^6.3.20",
+    "@solana/web3.js": "^1.87.6",
+    "@solana/wallet-adapter-react": "^0.15.35",
+    "@solana/wallet-adapter-react-ui": "^0.9.35",
+    "@solana/wallet-adapter-base": "^0.9.23",
+    "@solana/wallet-adapter-wallets": "^0.19.32",
+    "@solana/mobile-wallet-adapter-protocol": "^0.3.0",
+    "@solana/mobile-wallet-adapter-protocol-web3js": "^0.3.0",
+    "@solana/mobile-wallet-adapter-protocol-react": "^0.3.0",
+    "react-native-vector-icons": "^10.0.3",
+    "react-native-linear-gradient": "^2.8.3",
+    "react-native-svg": "14.1.0",
+    "expo-linear-gradient": "~12.7.1",
+    "expo-font": "~11.10.2",
+    "expo-asset": "~9.0.2",
+    "expo-crypto": "~12.8.1",
+    "expo-local-authentication": "~13.8.0",
+    "expo-secure-store": "~12.8.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@types/react": "~18.2.45",
+    "typescript": "^5.1.3"
+  },
+  "private": true,
+  "author": "ana1yzer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Taroada07/losana_dashboard.git"
+  },
+  "keywords": [
+    "solana",
+    "mobile",
+    "wallet",
+    "dashboard",
+    "react-native",
+    "expo",
+    "mobile-wallet-adapter",
+    "seed-vault"
+  ]
+} 
